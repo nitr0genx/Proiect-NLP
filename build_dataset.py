@@ -32,8 +32,6 @@ def is_valid(text):
         return False
     if re.search(r'http\S+', text):            # elimin linii cu URL-uri
         return False
-    if text.count('|') > 3:                    # elimin linii de tip tabel
-        return False
     return True
 
 # incarc enunturile

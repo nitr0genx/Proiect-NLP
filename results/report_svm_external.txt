@@ -1,0 +1,15 @@
+External Evaluation (Cross-domain)
+
+              precision    recall  f1-score   support
+
+          en     0.9615    1.0000    0.9804        25
+          es     1.0000    1.0000    1.0000        20
+          fr     0.9524    1.0000    0.9756        20
+          it     0.9524    1.0000    0.9756        20
+          pt     1.0000    1.0000    1.0000        20
+          ro     0.2473    0.9200    0.3898        25
+       ro-en     0.8824    0.1705    0.2857        88
+
+    accuracy                         0.6560       218
+   macro avg     0.8566    0.8701    0.8010       218
+weighted avg     0.8530    0.6560    0.6350       218
